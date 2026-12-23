@@ -21,6 +21,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2438868, 0)
 unique_name_in_owner = true
 transform = Transform3D(-0.21700971, 0, -0.030138185, 0, 0.2190925, 0, 0.030138185, 0, -0.21700971, 0.27111566, -0.11343384, -0.35545054)
 
+[node name="Marker3D" type="Marker3D" parent="Camera3D" unique_id=1113452178]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25523964, -0.09810197, -0.4923832)
+
 [node name="Reticle" type="TextureRect" parent="." unique_id=52549243]
 anchors_preset = 8
 anchor_left = 0.5
@@ -35,3 +39,9 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("3_g1dw6")
 expand_mode = 1
+
+[node name="Timer" type="Timer" parent="." unique_id=877653250]
+unique_name_in_owner = true
+wait_time = 0.2
+one_shot = true
+ignore_time_scale = true
